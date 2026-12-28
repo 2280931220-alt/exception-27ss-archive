@@ -23,6 +23,7 @@ jobs:
           unzip -q site-part-01.zip -d dist
           unzip -q site-part-02.zip -d dist
           unzip -q site-part-03.zip -d dist
+          unzip -qo site-update.zip -d dist
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
